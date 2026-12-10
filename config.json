@@ -1,0 +1,10 @@
+{
+  "project": "ArenaPulse",
+  "title": "Venue Crowd Readiness",
+  "sector": "Sports Events",
+  "subject": "venue entrance",
+  "metric": "Queue wait",
+  "unit": "minutes",
+  "threshold": 15,
+  "sample": "East Gate"
+}
